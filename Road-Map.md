@@ -28,7 +28,7 @@ They will be subdivided into the following categories:
 - Add tool bar items that can bring up this wiki, check for updates, see logs, and report bugs from inside the program (_100%_)
 - Include more appropriate icons and feedback to notify a user of any issues or the current status of the program (_75%_)
 
-### User Functionality
+### User Functionality (_51%_)
 
 - Download attachments within specific date range (between 2 dates, before/ after date) (_0%_)
 - Ability to exclude/include attachments based on Document type. (_0%_)
@@ -76,7 +76,7 @@ They will be subdivided into the following categories:
         - Renewed Youth Supports Case (_100%_)
         - Other Child Welfare Case (_100%_)
 
-### Lessons Learned
+### Lessons Learned (_20%_)
      
 - Handle situation where there are no items to combine into a pdf. Apparently the program just crashes! (_0%_)
 - Prompt for password on every use (_100%_)
